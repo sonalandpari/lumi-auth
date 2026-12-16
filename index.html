@@ -1,0 +1,21 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lumi Email Verification</title>
+</head>
+<body>
+    <h2>Email verification complete!</h2>
+    <p>Opening Lumi Academic Tracker...</p>
+
+    <script>
+        window.location.href =
+            "lumi://auth/verified" + window.location.search;
+    </script>
+
+    <p>If Lumi doesn't open automatically, tap below.</p>
+    <a href="lumi://auth/verified">Open Lumi Academic Tracker</a>
+</body>
+</html>
